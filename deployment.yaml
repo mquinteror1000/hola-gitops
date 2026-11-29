@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: nginx:1.25-alpine
+          image: docker.io/mquinteror1000/hola-app:b5a1cb7af7a35eacfe5ac9419e4fa0cb4b2b393c
           ports:
             - containerPort: 80
 ---
