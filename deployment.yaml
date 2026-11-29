@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: docker.io/mquinteror1000/hola-app:f9d1069a7c0d928d1e402ede8a135b3c755feb79
+          image: docker.io/mquinteror1000/hola-app:174a12bc62b52da7b207b309dea46b3ce233b4bc
           ports:
             - containerPort: 80
 ---
